@@ -1,0 +1,1 @@
+const s=["rdv","repas","produit","frais"],o={rdv:"RENDEZ-VOUS",repas:"REPAS",produit:"PRODUITS",frais:"FRAIS"},r={rdv:"Sous-total rendez-vous",repas:"Sous-total repas",produit:"Sous-total produits",frais:"Sous-total frais"};export{o as L,s as O,r as S};
